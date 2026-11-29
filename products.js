@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 28/11/2026 às 19:51
+ * Última atualização automática: 29/11/2026 às 06:56
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 28/11/2026 às 19:51";
+const LAST_CATALOG_SYNC = "Sincronizado em 29/11/2026 às 06:56";
 
 const INITIAL_PRODUCTS = [
   {
@@ -79,7 +79,7 @@ const INITIAL_PRODUCTS = [
     "image": "https://m.media-amazon.com/images/I/71DEK6jSqGL._AC_SY355_.jpg",
     "originalPrice": 99.9,
     "price": 58.06,
-    "rating": 4.6,
+    "rating": 5.0,
     "reviewsCount": 6666,
     "isPrime": true,
     "badge": "Cozinha",
@@ -190,7 +190,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/51--g83VecL._AC_SY355_.jpg",
     "originalPrice": 1504.78,
-    "price": 1264.15,
+    "price": 1264.29,
     "rating": 4.8,
     "reviewsCount": 8400,
     "isPrime": true,
