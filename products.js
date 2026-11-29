@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 29/11/2026 às 06:56
+ * Última atualização automática: 29/11/2026 às 20:19
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 29/11/2026 às 06:56";
+const LAST_CATALOG_SYNC = "Sincronizado em 29/11/2026 às 20:19";
 
 const INITIAL_PRODUCTS = [
   {
@@ -78,7 +78,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa & Eletro",
     "image": "https://m.media-amazon.com/images/I/71DEK6jSqGL._AC_SY355_.jpg",
     "originalPrice": 99.9,
-    "price": 58.06,
+    "price": 55.22,
     "rating": 5.0,
     "reviewsCount": 6666,
     "isPrime": true,
@@ -94,7 +94,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61aIuJu0M0L._AC_SY355_.jpg",
     "originalPrice": 1199.0,
-    "price": 629.1,
+    "price": 650.07,
     "rating": 2.0,
     "reviewsCount": 24363,
     "isPrime": true,
@@ -125,7 +125,7 @@ const INITIAL_PRODUCTS = [
     "category": "tecnologia",
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
-    "originalPrice": 5999.0,
+    "originalPrice": 4151.99,
     "price": 3936.99,
     "rating": 4.8,
     "reviewsCount": 2989,
@@ -140,7 +140,7 @@ const INITIAL_PRODUCTS = [
     "title": "Anker Zolo Power Bank 20.000mAh, Carregador Portátil, Cabo USB-C Integrado",
     "category": "tecnologia",
     "categoryName": "Tecnologia",
-    "image": "https://m.media-amazon.com/images/I/61sJenYVxrL._AC_SX342_.jpg",
+    "image": "https://m.media-amazon.com/images/I/6163u+t05QL._AC_SX342_.jpg",
     "originalPrice": 299.0,
     "price": 246.02,
     "rating": 1.0,
@@ -174,7 +174,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_SS115_.jpg",
     "originalPrice": 699.0,
-    "price": 409.41,
+    "price": 399.0,
     "rating": 4.6,
     "reviewsCount": 18700,
     "isPrime": true,
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 224.0,
+    "price": 249.99,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -286,7 +286,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Livros & Kindle",
     "image": "https://m.media-amazon.com/images/I/81eT2pjx4jL._SY342_.jpg",
     "originalPrice": 60.9,
-    "price": 36.75,
+    "price": 35.68,
     "rating": 4.8,
     "reviewsCount": 54000,
     "isPrime": true,
@@ -302,7 +302,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Livros & Kindle",
     "image": "https://m.media-amazon.com/images/I/71V4lNR2gKL._SY342_.jpg",
     "originalPrice": 79.9,
-    "price": 44.11,
+    "price": 43.0,
     "rating": 4.9,
     "reviewsCount": 46000,
     "isPrime": true,
