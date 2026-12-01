@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 30/11/2026 às 07:43
+ * Última atualização automática: 01/12/2026 às 01:42
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 30/11/2026 às 07:43";
+const LAST_CATALOG_SYNC = "Sincronizado em 01/12/2026 às 01:42";
 
 const INITIAL_PRODUCTS = [
   {
@@ -62,7 +62,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa & Eletro",
     "image": "https://m.media-amazon.com/images/I/716GA5MQQkL._AC_SY355_.jpg",
     "originalPrice": 549.9,
-    "price": 299.9,
+    "price": 332.4,
     "rating": 4.3,
     "reviewsCount": 16700,
     "isPrime": true,
@@ -125,8 +125,8 @@ const INITIAL_PRODUCTS = [
     "category": "tecnologia",
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
-    "originalPrice": 4151.99,
-    "price": 3936.99,
+    "originalPrice": 3999.0,
+    "price": 3794.0,
     "rating": 4.8,
     "reviewsCount": 2989,
     "isPrime": true,
