@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 03/12/2026 às 14:55
+ * Última atualização automática: 04/12/2026 às 13:20
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 03/12/2026 às 14:55";
+const LAST_CATALOG_SYNC = "Sincronizado em 04/12/2026 às 13:20";
 
 const INITIAL_PRODUCTS = [
   {
@@ -14,7 +14,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/51sXUs-tZiL._AC_SY355_.jpg",
     "originalPrice": 45.9,
-    "price": 49.9,
+    "price": 57.99,
     "rating": 4.7,
     "reviewsCount": 18400,
     "isPrime": true,
@@ -62,7 +62,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa & Eletro",
     "image": "https://m.media-amazon.com/images/I/716GA5MQQkL._AC_SY355_.jpg",
     "originalPrice": 549.9,
-    "price": 354.11,
+    "price": 352.29,
     "rating": 4.3,
     "reviewsCount": 16700,
     "isPrime": true,
@@ -78,7 +78,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa & Eletro",
     "image": "https://m.media-amazon.com/images/I/71DEK6jSqGL._AC_SY355_.jpg",
     "originalPrice": 99.9,
-    "price": 58.89,
+    "price": 59.91,
     "rating": 5.0,
     "reviewsCount": 6666,
     "isPrime": true,
@@ -110,7 +110,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61nBzdfoI9L._AC_SY355_.jpg",
     "originalPrice": 134.7,
-    "price": 104.49,
+    "price": 127.96,
     "rating": 5.0,
     "reviewsCount": 2989,
     "isPrime": true,
@@ -189,7 +189,7 @@ const INITIAL_PRODUCTS = [
     "category": "setup",
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/51--g83VecL._AC_SY355_.jpg",
-    "originalPrice": 1906.92,
+    "originalPrice": 1925.14,
     "price": 1389.99,
     "rating": 4.8,
     "reviewsCount": 8400,
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 259.99,
+    "price": 259.34,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -302,7 +302,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Livros & Kindle",
     "image": "https://m.media-amazon.com/images/I/71V4lNR2gKL._SY342_.jpg",
     "originalPrice": 79.9,
-    "price": 49.14,
+    "price": 49.15,
     "rating": 4.9,
     "reviewsCount": 46000,
     "isPrime": true,
