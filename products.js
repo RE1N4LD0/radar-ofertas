@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 05/12/2026 às 07:13
+ * Última atualização automática: 05/12/2026 às 20:16
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 05/12/2026 às 07:13";
+const LAST_CATALOG_SYNC = "Sincronizado em 05/12/2026 às 20:16";
 
 const INITIAL_PRODUCTS = [
   {
@@ -13,8 +13,8 @@ const INITIAL_PRODUCTS = [
     "category": "casa-inteligente",
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/51sXUs-tZiL._AC_SY355_.jpg",
-    "originalPrice": 45.9,
-    "price": 57.99,
+    "originalPrice": 49.0,
+    "price": 46.55,
     "rating": 4.7,
     "reviewsCount": 18400,
     "isPrime": true,
@@ -30,7 +30,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/61evEYmxBZL._AC_SY355_.jpg",
     "originalPrice": 649.0,
-    "price": 579.0,
+    "price": 579.01,
     "rating": 4.8,
     "reviewsCount": 42100,
     "isPrime": true,
@@ -94,8 +94,8 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61aIuJu0M0L._AC_SY355_.jpg",
     "originalPrice": 1199.0,
-    "price": 797.05,
-    "rating": 4.8,
+    "price": 718.1,
+    "rating": 5.0,
     "reviewsCount": 24363,
     "isPrime": true,
     "badge": "Top Gamer",
@@ -125,9 +125,9 @@ const INITIAL_PRODUCTS = [
     "category": "tecnologia",
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
-    "originalPrice": 4296.57,
-    "price": 4061.57,
-    "rating": 4.8,
+    "originalPrice": 38020.0,
+    "price": 4118.8,
+    "rating": 4.9,
     "reviewsCount": 2989,
     "isPrime": true,
     "badge": "Caixa de Som",
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 259.34,
+    "price": 287.49,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -222,7 +222,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Games",
     "image": "https://m.media-amazon.com/images/I/51iXILIT27L._AC_SX342_.jpg",
     "originalPrice": 399.0,
-    "price": 379.05,
+    "price": 359.0,
     "rating": 4.8,
     "reviewsCount": 14500,
     "isPrime": true,
@@ -268,7 +268,7 @@ const INITIAL_PRODUCTS = [
     "title": "Kindle 16 GB (modelo 2024) - Leve e compacto, com tela antirreflexo, trocas de página rápidas, luz frontal ajustável e bateria de longa duração - Cor Verde",
     "category": "livros-kindle",
     "categoryName": "Livros & Kindle",
-    "image": "https://m.media-amazon.com/images/I/714JQx5cAXL._AC_SY355_.jpg",
+    "image": "https://m.media-amazon.com/images/I/51YwEzbKypL._AC_SX355_.jpg",
     "originalPrice": 899.0,
     "price": 899.0,
     "rating": 4.8,
@@ -334,8 +334,8 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/51MnEf3yzmL._AC_SY355_.jpg",
     "originalPrice": 699.9,
-    "price": 580.92,
-    "rating": 4.7,
+    "price": 490.0,
+    "rating": 5.0,
     "reviewsCount": 9800,
     "isPrime": true,
     "badge": "Cozinha Prática",
