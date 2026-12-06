@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 06/12/2026 às 07:01
+ * Última atualização automática: 06/12/2026 às 20:17
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 06/12/2026 às 07:01";
+const LAST_CATALOG_SYNC = "Sincronizado em 06/12/2026 às 20:17";
 
 const INITIAL_PRODUCTS = [
   {
@@ -62,7 +62,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa & Eletro",
     "image": "https://m.media-amazon.com/images/I/716GA5MQQkL._AC_SY355_.jpg",
     "originalPrice": 549.9,
-    "price": 352.29,
+    "price": 327.64,
     "rating": 4.3,
     "reviewsCount": 16700,
     "isPrime": true,
@@ -94,7 +94,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61aIuJu0M0L._AC_SY355_.jpg",
     "originalPrice": 1199.0,
-    "price": 809.4,
+    "price": 782.91,
     "rating": 4.8,
     "reviewsCount": 24363,
     "isPrime": true,
@@ -125,7 +125,7 @@ const INITIAL_PRODUCTS = [
     "category": "tecnologia",
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
-    "originalPrice": 38020.0,
+    "originalPrice": 4118.8,
     "price": 3893.85,
     "rating": 4.9,
     "reviewsCount": 2989,
@@ -174,7 +174,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_SS115_.jpg",
     "originalPrice": 699.0,
-    "price": 599.0,
+    "price": 605.0,
     "rating": 4.6,
     "reviewsCount": 18700,
     "isPrime": true,
@@ -222,7 +222,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Games",
     "image": "https://m.media-amazon.com/images/I/51iXILIT27L._AC_SX342_.jpg",
     "originalPrice": 399.0,
-    "price": 359.0,
+    "price": 148.26,
     "rating": 4.8,
     "reviewsCount": 14500,
     "isPrime": true,
@@ -334,8 +334,8 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/51MnEf3yzmL._AC_SY355_.jpg",
     "originalPrice": 699.9,
-    "price": 490.0,
-    "rating": 5.0,
+    "price": 598.4,
+    "rating": 4.7,
     "reviewsCount": 9800,
     "isPrime": true,
     "badge": "Cozinha Prática",
@@ -351,7 +351,7 @@ const INITIAL_PRODUCTS = [
     "image": "https://m.media-amazon.com/images/I/61hVSgGbu9L._AC_SY355_.jpg",
     "originalPrice": 24.27,
     "price": 19.47,
-    "rating": 3.5,
+    "rating": 3.6,
     "reviewsCount": 6100,
     "isPrime": true,
     "badge": "Organização",
