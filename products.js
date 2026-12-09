@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 08/12/2026 às 23:26
+ * Última atualização automática: 09/12/2026 às 10:54
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 08/12/2026 às 23:26";
+const LAST_CATALOG_SYNC = "Sincronizado em 09/12/2026 às 10:54";
 
 const INITIAL_PRODUCTS = [
   {
@@ -109,8 +109,8 @@ const INITIAL_PRODUCTS = [
     "category": "tecnologia",
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61nBzdfoI9L._AC_SY355_.jpg",
-    "originalPrice": 134.7,
-    "price": 127.96,
+    "originalPrice": 124.9,
+    "price": 118.16,
     "rating": 5.0,
     "reviewsCount": 2989,
     "isPrime": true,
@@ -125,9 +125,9 @@ const INITIAL_PRODUCTS = [
     "category": "tecnologia",
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
-    "originalPrice": 4118.8,
-    "price": 3898.8,
-    "rating": 4.9,
+    "originalPrice": 4312.51,
+    "price": 4092.51,
+    "rating": 4.8,
     "reviewsCount": 2989,
     "isPrime": true,
     "badge": "Caixa de Som",
@@ -159,7 +159,7 @@ const INITIAL_PRODUCTS = [
     "image": "https://m.media-amazon.com/images/I/512PNKi1KAL._AC_SY355_.jpg",
     "originalPrice": 119.0,
     "price": 103.55,
-    "rating": 4.6,
+    "rating": 5.0,
     "reviewsCount": 4200,
     "isPrime": true,
     "badge": "Carregador Turbo",
@@ -222,7 +222,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Games",
     "image": "https://m.media-amazon.com/images/I/51iXILIT27L._AC_SX342_.jpg",
     "originalPrice": 399.0,
-    "price": 149.37,
+    "price": 379.05,
     "rating": 4.8,
     "reviewsCount": 14500,
     "isPrime": true,
@@ -351,7 +351,7 @@ const INITIAL_PRODUCTS = [
     "image": "https://m.media-amazon.com/images/I/61hVSgGbu9L._AC_SY355_.jpg",
     "originalPrice": 24.27,
     "price": 19.47,
-    "rating": 3.6,
+    "rating": 3.4,
     "reviewsCount": 6100,
     "isPrime": true,
     "badge": "Organização",
