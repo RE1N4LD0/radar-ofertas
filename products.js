@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 09/12/2026 às 10:54
+ * Última atualização automática: 10/12/2026 às 02:47
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 09/12/2026 às 10:54";
+const LAST_CATALOG_SYNC = "Sincronizado em 10/12/2026 às 02:47";
 
 const INITIAL_PRODUCTS = [
   {
@@ -78,7 +78,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa & Eletro",
     "image": "https://m.media-amazon.com/images/I/71DEK6jSqGL._AC_SY355_.jpg",
     "originalPrice": 99.9,
-    "price": 59.9,
+    "price": 59.44,
     "rating": 5.0,
     "reviewsCount": 6666,
     "isPrime": true,
@@ -94,7 +94,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61aIuJu0M0L._AC_SY355_.jpg",
     "originalPrice": 1199.0,
-    "price": 740.05,
+    "price": 749.55,
     "rating": 5.0,
     "reviewsCount": 24363,
     "isPrime": true,
@@ -125,8 +125,8 @@ const INITIAL_PRODUCTS = [
     "category": "tecnologia",
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
-    "originalPrice": 4312.51,
-    "price": 4092.51,
+    "originalPrice": 5999.0,
+    "price": 3799.99,
     "rating": 4.8,
     "reviewsCount": 2989,
     "isPrime": true,
@@ -172,10 +172,10 @@ const INITIAL_PRODUCTS = [
     "title": "Logitech Mouse sem fio MX Master 3S edição padrão com receptor USB Logi Bolt, rolagem ultrarrápida, Ergo, 8K DPI, Track on Glass, Cliques silenciosos, USB-C, Bluetooth, Windows, Linux, Chrome",
     "category": "setup",
     "categoryName": "Setup & PC",
-    "image": "https://m.media-amazon.com/images/I/61xKiCADfpL._AC_SS115_.jpg",
+    "image": "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_SS115_.jpg",
     "originalPrice": 699.0,
-    "price": 1712.19,
-    "rating": 4.4,
+    "price": 605.0,
+    "rating": 4.6,
     "reviewsCount": 18700,
     "isPrime": true,
     "badge": "Profissional",
@@ -268,7 +268,7 @@ const INITIAL_PRODUCTS = [
     "title": "Kindle 16 GB (modelo 2024) - Leve e compacto, com tela antirreflexo, trocas de página rápidas, luz frontal ajustável e bateria de longa duração - Cor Verde",
     "category": "livros-kindle",
     "categoryName": "Livros & Kindle",
-    "image": "https://m.media-amazon.com/images/I/51YwEzbKypL._AC_SX355_.jpg",
+    "image": "https://m.media-amazon.com/images/I/714JQx5cAXL._AC_SY355_.jpg",
     "originalPrice": 899.0,
     "price": 899.0,
     "rating": 4.8,
