@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 16/12/2026 às 05:50
+ * Última atualização automática: 16/12/2026 às 20:57
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 16/12/2026 às 05:50";
+const LAST_CATALOG_SYNC = "Sincronizado em 16/12/2026 às 20:57";
 
 const INITIAL_PRODUCTS = [
   {
@@ -14,7 +14,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/51sXUs-tZiL._AC_SY355_.jpg",
     "originalPrice": 49.0,
-    "price": 45.9,
+    "price": 57.99,
     "rating": 4.7,
     "reviewsCount": 18400,
     "isPrime": true,
@@ -124,10 +124,10 @@ const INITIAL_PRODUCTS = [
     "title": "JBL PartyBox 520, Caixa de Som Bluetooth com Show de Luzes - Preto",
     "category": "tecnologia",
     "categoryName": "Tecnologia",
-    "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
+    "image": "https://m.media-amazon.com/images/I/61qkBOtq8OL._AC_SS115_.jpg",
     "originalPrice": 4222.11,
-    "price": 4002.11,
-    "rating": 4.9,
+    "price": 2649.0,
+    "rating": 4.7,
     "reviewsCount": 2989,
     "isPrime": true,
     "badge": "Caixa de Som",
@@ -334,7 +334,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/51MnEf3yzmL._AC_SY355_.jpg",
     "originalPrice": 699.9,
-    "price": 568.48,
+    "price": 568.49,
     "rating": 4.7,
     "reviewsCount": 9800,
     "isPrime": true,
