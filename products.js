@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 15/12/2026 às 09:57
+ * Última atualização automática: 16/12/2026 às 05:50
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 15/12/2026 às 09:57";
+const LAST_CATALOG_SYNC = "Sincronizado em 16/12/2026 às 05:50";
 
 const INITIAL_PRODUCTS = [
   {
@@ -14,7 +14,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/51sXUs-tZiL._AC_SY355_.jpg",
     "originalPrice": 49.0,
-    "price": 57.99,
+    "price": 45.9,
     "rating": 4.7,
     "reviewsCount": 18400,
     "isPrime": true,
@@ -94,8 +94,8 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61aIuJu0M0L._AC_SY355_.jpg",
     "originalPrice": 1199.0,
-    "price": 756.2,
-    "rating": 5.0,
+    "price": 664.05,
+    "rating": 2.0,
     "reviewsCount": 24363,
     "isPrime": true,
     "badge": "Top Gamer",
@@ -174,7 +174,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_SS115_.jpg",
     "originalPrice": 699.0,
-    "price": 409.9,
+    "price": 419.9,
     "rating": 4.6,
     "reviewsCount": 18700,
     "isPrime": true,
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 317.64,
+    "price": 275.4,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -222,7 +222,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Games",
     "image": "https://m.media-amazon.com/images/I/51iXILIT27L._AC_SX342_.jpg",
     "originalPrice": 399.0,
-    "price": 379.05,
+    "price": 152.76,
     "rating": 4.8,
     "reviewsCount": 14500,
     "isPrime": true,
@@ -334,7 +334,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/51MnEf3yzmL._AC_SY355_.jpg",
     "originalPrice": 699.9,
-    "price": 563.9,
+    "price": 568.48,
     "rating": 4.7,
     "reviewsCount": 9800,
     "isPrime": true,
