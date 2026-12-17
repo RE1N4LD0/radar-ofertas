@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 16/12/2026 às 20:57
+ * Última atualização automática: 17/12/2026 às 05:30
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 16/12/2026 às 20:57";
+const LAST_CATALOG_SYNC = "Sincronizado em 17/12/2026 às 05:30";
 
 const INITIAL_PRODUCTS = [
   {
