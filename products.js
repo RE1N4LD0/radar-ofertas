@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 17/12/2026 às 17:51
+ * Última atualização automática: 18/12/2026 às 04:56
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 17/12/2026 às 17:51";
+const LAST_CATALOG_SYNC = "Sincronizado em 18/12/2026 às 04:56";
 
 const INITIAL_PRODUCTS = [
   {
@@ -140,10 +140,10 @@ const INITIAL_PRODUCTS = [
     "title": "Anker Zolo Power Bank 20.000mAh, Carregador Portátil, Cabo USB-C Integrado",
     "category": "tecnologia",
     "categoryName": "Tecnologia",
-    "image": "https://m.media-amazon.com/images/I/61sJenYVxrL._AC_SX342_.jpg",
+    "image": "https://m.media-amazon.com/images/I/71dtWcdTFlL._AC_SS115_.jpg",
     "originalPrice": 299.0,
-    "price": 284.05,
-    "rating": 1.0,
+    "price": 164.55,
+    "rating": 4.1,
     "reviewsCount": 5120,
     "isPrime": true,
     "badge": "Power Bank",
@@ -221,9 +221,9 @@ const INITIAL_PRODUCTS = [
     "category": "games",
     "categoryName": "Games",
     "image": "https://m.media-amazon.com/images/I/51iXILIT27L._AC_SX342_.jpg",
-    "originalPrice": 399.0,
-    "price": 152.76,
-    "rating": 4.8,
+    "originalPrice": 324.0,
+    "price": 239.18,
+    "rating": 5.0,
     "reviewsCount": 14500,
     "isPrime": true,
     "badge": "Controle Gamer",
