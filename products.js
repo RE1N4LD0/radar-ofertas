@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 18/12/2026 às 17:36
+ * Última atualização automática: 19/12/2026 às 04:48
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 18/12/2026 às 17:36";
+const LAST_CATALOG_SYNC = "Sincronizado em 19/12/2026 às 04:48";
 
 const INITIAL_PRODUCTS = [
   {
@@ -94,8 +94,8 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61aIuJu0M0L._AC_SY355_.jpg",
     "originalPrice": 1199.0,
-    "price": 664.05,
-    "rating": 2.0,
+    "price": 756.2,
+    "rating": 5.0,
     "reviewsCount": 24363,
     "isPrime": true,
     "badge": "Top Gamer",
@@ -124,10 +124,10 @@ const INITIAL_PRODUCTS = [
     "title": "JBL PartyBox 520, Caixa de Som Bluetooth com Show de Luzes - Preto",
     "category": "tecnologia",
     "categoryName": "Tecnologia",
-    "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
+    "image": "https://m.media-amazon.com/images/I/71PLfCUq10L._AC_SS115_.jpg",
     "originalPrice": 5999.0,
-    "price": 3704.99,
-    "rating": 4.9,
+    "price": 3229.05,
+    "rating": 4.8,
     "reviewsCount": 2989,
     "isPrime": true,
     "badge": "Caixa de Som",
@@ -140,10 +140,10 @@ const INITIAL_PRODUCTS = [
     "title": "Anker Zolo Power Bank 20.000mAh, Carregador Portátil, Cabo USB-C Integrado",
     "category": "tecnologia",
     "categoryName": "Tecnologia",
-    "image": "https://m.media-amazon.com/images/I/71dtWcdTFlL._AC_SS115_.jpg",
-    "originalPrice": 299.0,
-    "price": 164.55,
-    "rating": 4.1,
+    "image": "https://m.media-amazon.com/images/I/6163u+t05QL._AC_SX342_.jpg",
+    "originalPrice": 305.0,
+    "price": 289.75,
+    "rating": 4.7,
     "reviewsCount": 5120,
     "isPrime": true,
     "badge": "Power Bank",
@@ -172,10 +172,10 @@ const INITIAL_PRODUCTS = [
     "title": "Logitech Mouse sem fio MX Master 3S edição padrão com receptor USB Logi Bolt, rolagem ultrarrápida, Ergo, 8K DPI, Track on Glass, Cliques silenciosos, USB-C, Bluetooth, Windows, Linux, Chrome",
     "category": "setup",
     "categoryName": "Setup & PC",
-    "image": "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_SS115_.jpg",
+    "image": "https://m.media-amazon.com/images/I/61+OT7FPABL._AC_SY355_.jpg",
     "originalPrice": 699.0,
-    "price": 419.9,
-    "rating": 4.6,
+    "price": 13.73,
+    "rating": 4.5,
     "reviewsCount": 18700,
     "isPrime": true,
     "badge": "Profissional",
@@ -190,7 +190,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/51--g83VecL._AC_SY355_.jpg",
     "originalPrice": 1969.99,
-    "price": 1389.99,
+    "price": 1390.0,
     "rating": 4.7,
     "reviewsCount": 8400,
     "isPrime": true,
@@ -302,7 +302,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Livros & Kindle",
     "image": "https://m.media-amazon.com/images/I/71V4lNR2gKL._SY342_.jpg",
     "originalPrice": 79.9,
-    "price": 49.52,
+    "price": 48.64,
     "rating": 4.9,
     "reviewsCount": 46000,
     "isPrime": true,
@@ -334,7 +334,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/51MnEf3yzmL._AC_SY355_.jpg",
     "originalPrice": 699.9,
-    "price": 568.49,
+    "price": 568.48,
     "rating": 4.7,
     "reviewsCount": 9800,
     "isPrime": true,
