@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 19/12/2026 às 16:52
+ * Última atualização automática: 20/12/2026 às 04:37
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 19/12/2026 às 16:52";
+const LAST_CATALOG_SYNC = "Sincronizado em 20/12/2026 às 04:37";
 
 const INITIAL_PRODUCTS = [
   {
@@ -94,8 +94,8 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61aIuJu0M0L._AC_SY355_.jpg",
     "originalPrice": 1199.0,
-    "price": 756.2,
-    "rating": 5.0,
+    "price": 664.05,
+    "rating": 2.0,
     "reviewsCount": 24363,
     "isPrime": true,
     "badge": "Top Gamer",
