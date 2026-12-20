@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 20/12/2026 às 04:37
+ * Última atualização automática: 20/12/2026 às 17:07
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 20/12/2026 às 04:37";
+const LAST_CATALOG_SYNC = "Sincronizado em 20/12/2026 às 17:07";
 
 const INITIAL_PRODUCTS = [
   {
@@ -126,7 +126,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/71PLfCUq10L._AC_SS115_.jpg",
     "originalPrice": 5999.0,
-    "price": 3229.05,
+    "price": 3498.97,
     "rating": 4.8,
     "reviewsCount": 2989,
     "isPrime": true,
@@ -335,7 +335,7 @@ const INITIAL_PRODUCTS = [
     "image": "https://m.media-amazon.com/images/I/51MnEf3yzmL._AC_SY355_.jpg",
     "originalPrice": 699.9,
     "price": 568.48,
-    "rating": 4.7,
+    "rating": 4.6,
     "reviewsCount": 9800,
     "isPrime": true,
     "badge": "Cozinha Prática",
