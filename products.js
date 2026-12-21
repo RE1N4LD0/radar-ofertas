@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 20/12/2026 às 17:07
+ * Última atualização automática: 21/12/2026 às 05:03
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 20/12/2026 às 17:07";
+const LAST_CATALOG_SYNC = "Sincronizado em 21/12/2026 às 05:03";
 
 const INITIAL_PRODUCTS = [
   {
@@ -14,7 +14,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/51sXUs-tZiL._AC_SY355_.jpg",
     "originalPrice": 49.0,
-    "price": 57.99,
+    "price": 45.9,
     "rating": 4.7,
     "reviewsCount": 18400,
     "isPrime": true,
@@ -62,8 +62,8 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa & Eletro",
     "image": "https://m.media-amazon.com/images/I/716GA5MQQkL._AC_SY355_.jpg",
     "originalPrice": 549.9,
-    "price": 339.9,
-    "rating": 4.3,
+    "price": 404.09,
+    "rating": 5.0,
     "reviewsCount": 16700,
     "isPrime": true,
     "badge": "Robô Limpeza",
@@ -124,10 +124,10 @@ const INITIAL_PRODUCTS = [
     "title": "JBL PartyBox 520, Caixa de Som Bluetooth com Show de Luzes - Preto",
     "category": "tecnologia",
     "categoryName": "Tecnologia",
-    "image": "https://m.media-amazon.com/images/I/71PLfCUq10L._AC_SS115_.jpg",
+    "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
     "originalPrice": 5999.0,
-    "price": 3498.97,
-    "rating": 4.8,
+    "price": 4222.11,
+    "rating": 4.9,
     "reviewsCount": 2989,
     "isPrime": true,
     "badge": "Caixa de Som",
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 275.4,
+    "price": 305.94,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -286,7 +286,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Livros & Kindle",
     "image": "https://m.media-amazon.com/images/I/81eT2pjx4jL._SY342_.jpg",
     "originalPrice": 60.9,
-    "price": 40.47,
+    "price": 38.99,
     "rating": 4.8,
     "reviewsCount": 54000,
     "isPrime": true,
