@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 22/12/2026 às 06:22
+ * Última atualização automática: 22/12/2026 às 19:04
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 22/12/2026 às 06:22";
+const LAST_CATALOG_SYNC = "Sincronizado em 22/12/2026 às 19:04";
 
 const INITIAL_PRODUCTS = [
   {
@@ -14,7 +14,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/51sXUs-tZiL._AC_SY355_.jpg",
     "originalPrice": 49.0,
-    "price": 45.9,
+    "price": 46.55,
     "rating": 4.7,
     "reviewsCount": 18400,
     "isPrime": true,
@@ -57,7 +57,7 @@ const INITIAL_PRODUCTS = [
   {
     "id": "prod-B0B9PSBNYL",
     "asin": "B0B9PSBNYL",
-    "title": "WAP Robô Aspirador Robot W90 3 em 1, 250ml, Bivolt, Sistema Antiqueda",
+    "title": "Robô Aspirador de Pó WAP ROBOT W90 3 em 1, Varre, Aspira e Passa Pano, Sensor Antiqueda, Bivolt",
     "category": "casa-inteligente",
     "categoryName": "Casa & Eletro",
     "image": "https://m.media-amazon.com/images/I/716GA5MQQkL._AC_SY355_.jpg",
@@ -68,7 +68,7 @@ const INITIAL_PRODUCTS = [
     "isPrime": true,
     "badge": "Robô Limpeza",
     "amazonUrl": "https://www.amazon.com.br/dp/B0B9PSBNYL",
-    "description": "WAP Robô Aspirador Robot W90 3 em 1, 250ml, Bivolt, Sistema Antiqueda"
+    "description": "Robô Aspirador de Pó WAP ROBOT W90 3 em 1, Varre, Aspira e Passa Pano, Sensor Antiqueda, Bivolt"
   },
   {
     "id": "prod-B076FGHHNG",
@@ -126,7 +126,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
     "originalPrice": 5999.0,
-    "price": 3704.99,
+    "price": 4222.11,
     "rating": 4.9,
     "reviewsCount": 2989,
     "isPrime": true,
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 299.0,
+    "price": 305.94,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -286,7 +286,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Livros & Kindle",
     "image": "https://m.media-amazon.com/images/I/81eT2pjx4jL._SY342_.jpg",
     "originalPrice": 60.9,
-    "price": 38.99,
+    "price": 38.38,
     "rating": 4.8,
     "reviewsCount": 54000,
     "isPrime": true,
@@ -334,7 +334,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/51MnEf3yzmL._AC_SY355_.jpg",
     "originalPrice": 699.9,
-    "price": 568.48,
+    "price": 592.53,
     "rating": 4.6,
     "reviewsCount": 9800,
     "isPrime": true,
