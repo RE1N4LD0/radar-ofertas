@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 22/12/2026 às 19:04
+ * Última atualização automática: 23/12/2026 às 05:42
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 22/12/2026 às 19:04";
+const LAST_CATALOG_SYNC = "Sincronizado em 23/12/2026 às 05:42";
 
 const INITIAL_PRODUCTS = [
   {
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 305.94,
+    "price": 299.0,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
