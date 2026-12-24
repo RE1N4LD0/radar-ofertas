@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 24/12/2026 às 05:44
+ * Última atualização automática: 24/12/2026 às 18:36
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 24/12/2026 às 05:44";
+const LAST_CATALOG_SYNC = "Sincronizado em 24/12/2026 às 18:36";
 
 const INITIAL_PRODUCTS = [
   {
@@ -14,7 +14,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/51sXUs-tZiL._AC_SY355_.jpg",
     "originalPrice": 49.0,
-    "price": 46.55,
+    "price": 49.9,
     "rating": 4.7,
     "reviewsCount": 18400,
     "isPrime": true,
@@ -191,7 +191,7 @@ const INITIAL_PRODUCTS = [
     "image": "https://m.media-amazon.com/images/I/51--g83VecL._AC_SY355_.jpg",
     "originalPrice": 1969.99,
     "price": 1390.0,
-    "rating": 4.8,
+    "rating": 4.7,
     "reviewsCount": 8400,
     "isPrime": true,
     "badge": "Teclado Gamer",
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 299.0,
+    "price": 305.94,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -270,7 +270,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Livros & Kindle",
     "image": "https://m.media-amazon.com/images/I/714JQx5cAXL._AC_SY355_.jpg",
     "originalPrice": 899.0,
-    "price": 99.0,
+    "price": 899.0,
     "rating": 4.8,
     "reviewsCount": 18200,
     "isPrime": true,
@@ -334,8 +334,8 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/51MnEf3yzmL._AC_SY355_.jpg",
     "originalPrice": 699.9,
-    "price": 592.53,
-    "rating": 4.6,
+    "price": 592.54,
+    "rating": 4.7,
     "reviewsCount": 9800,
     "isPrime": true,
     "badge": "Cozinha Prática",
@@ -351,7 +351,7 @@ const INITIAL_PRODUCTS = [
     "image": "https://m.media-amazon.com/images/I/61hVSgGbu9L._AC_SY355_.jpg",
     "originalPrice": 24.27,
     "price": 19.47,
-    "rating": 3.4,
+    "rating": 3.2,
     "reviewsCount": 6100,
     "isPrime": true,
     "badge": "Organização",
