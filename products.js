@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 24/12/2026 às 18:36
+ * Última atualização automática: 25/12/2026 às 05:35
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 24/12/2026 às 18:36";
+const LAST_CATALOG_SYNC = "Sincronizado em 25/12/2026 às 05:35";
 
 const INITIAL_PRODUCTS = [
   {
@@ -191,7 +191,7 @@ const INITIAL_PRODUCTS = [
     "image": "https://m.media-amazon.com/images/I/51--g83VecL._AC_SY355_.jpg",
     "originalPrice": 1969.99,
     "price": 1390.0,
-    "rating": 4.7,
+    "rating": 4.8,
     "reviewsCount": 8400,
     "isPrime": true,
     "badge": "Teclado Gamer",
@@ -270,7 +270,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Livros & Kindle",
     "image": "https://m.media-amazon.com/images/I/714JQx5cAXL._AC_SY355_.jpg",
     "originalPrice": 899.0,
-    "price": 899.0,
+    "price": 99.0,
     "rating": 4.8,
     "reviewsCount": 18200,
     "isPrime": true,
