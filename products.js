@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 25/12/2026 às 18:37
+ * Última atualização automática: 26/12/2026 às 05:30
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 25/12/2026 às 18:37";
+const LAST_CATALOG_SYNC = "Sincronizado em 26/12/2026 às 05:30";
 
 const INITIAL_PRODUCTS = [
   {
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 299.0,
+    "price": 318.52,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -270,7 +270,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Livros & Kindle",
     "image": "https://m.media-amazon.com/images/I/714JQx5cAXL._AC_SY355_.jpg",
     "originalPrice": 899.0,
-    "price": 99.0,
+    "price": 899.0,
     "rating": 4.8,
     "reviewsCount": 18200,
     "isPrime": true,
