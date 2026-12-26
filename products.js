@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 26/12/2026 às 05:30
+ * Última atualização automática: 26/12/2026 às 17:35
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 26/12/2026 às 05:30";
+const LAST_CATALOG_SYNC = "Sincronizado em 26/12/2026 às 17:35";
 
 const INITIAL_PRODUCTS = [
   {
@@ -111,7 +111,7 @@ const INITIAL_PRODUCTS = [
     "image": "https://m.media-amazon.com/images/I/61nBzdfoI9L._AC_SY355_.jpg",
     "originalPrice": 119.99,
     "price": 113.99,
-    "rating": 5.0,
+    "rating": 4.7,
     "reviewsCount": 2989,
     "isPrime": true,
     "badge": "Smartwatch",
@@ -126,7 +126,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
     "originalPrice": 5999.0,
-    "price": 4222.11,
+    "price": 4369.05,
     "rating": 4.9,
     "reviewsCount": 2989,
     "isPrime": true,
@@ -255,7 +255,7 @@ const INITIAL_PRODUCTS = [
     "image": "https://m.media-amazon.com/images/I/51SbkFRJdwL._AC_SX342_.jpg",
     "originalPrice": 69.97,
     "price": 66.47,
-    "rating": 4.6,
+    "rating": 4.7,
     "reviewsCount": 3800,
     "isPrime": true,
     "badge": "Acessório PS5",
@@ -270,7 +270,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Livros & Kindle",
     "image": "https://m.media-amazon.com/images/I/714JQx5cAXL._AC_SY355_.jpg",
     "originalPrice": 899.0,
-    "price": 899.0,
+    "price": 99.0,
     "rating": 4.8,
     "reviewsCount": 18200,
     "isPrime": true,
@@ -286,7 +286,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Livros & Kindle",
     "image": "https://m.media-amazon.com/images/I/81eT2pjx4jL._SY342_.jpg",
     "originalPrice": 60.9,
-    "price": 38.38,
+    "price": 37.46,
     "rating": 4.8,
     "reviewsCount": 54000,
     "isPrime": true,
@@ -318,7 +318,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/61IUyaJvKIL._AC_SY355_.jpg",
     "originalPrice": 35.69,
-    "price": 35.69,
+    "price": 35.79,
     "rating": 4.8,
     "reviewsCount": 14200,
     "isPrime": true,
@@ -334,7 +334,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/51MnEf3yzmL._AC_SY355_.jpg",
     "originalPrice": 699.9,
-    "price": 592.53,
+    "price": 592.54,
     "rating": 4.7,
     "reviewsCount": 9800,
     "isPrime": true,
