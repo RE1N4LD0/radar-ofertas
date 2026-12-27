@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 26/12/2026 às 17:35
+ * Última atualização automática: 27/12/2026 às 05:19
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 26/12/2026 às 17:35";
+const LAST_CATALOG_SYNC = "Sincronizado em 27/12/2026 às 05:19";
 
 const INITIAL_PRODUCTS = [
   {
@@ -172,10 +172,10 @@ const INITIAL_PRODUCTS = [
     "title": "Logitech Mouse sem fio MX Master 3S edição padrão com receptor USB Logi Bolt, rolagem ultrarrápida, Ergo, 8K DPI, Track on Glass, Cliques silenciosos, USB-C, Bluetooth, Windows, Linux, Chrome",
     "category": "setup",
     "categoryName": "Setup & PC",
-    "image": "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_SS115_.jpg",
+    "image": "https://m.media-amazon.com/images/I/61xKiCADfpL._AC_SS115_.jpg",
     "originalPrice": 699.0,
-    "price": 419.9,
-    "rating": 4.6,
+    "price": 1826.72,
+    "rating": 4.4,
     "reviewsCount": 18700,
     "isPrime": true,
     "badge": "Profissional",
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 318.52,
+    "price": 299.0,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -302,7 +302,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Livros & Kindle",
     "image": "https://m.media-amazon.com/images/I/71V4lNR2gKL._SY342_.jpg",
     "originalPrice": 79.9,
-    "price": 48.64,
+    "price": 49.0,
     "rating": 4.9,
     "reviewsCount": 46000,
     "isPrime": true,
