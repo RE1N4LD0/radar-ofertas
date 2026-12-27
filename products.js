@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 27/12/2026 às 05:19
+ * Última atualização automática: 27/12/2026 às 17:57
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 27/12/2026 às 05:19";
+const LAST_CATALOG_SYNC = "Sincronizado em 27/12/2026 às 17:57";
 
 const INITIAL_PRODUCTS = [
   {
@@ -62,7 +62,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa & Eletro",
     "image": "https://m.media-amazon.com/images/I/716GA5MQQkL._AC_SY355_.jpg",
     "originalPrice": 549.9,
-    "price": 404.1,
+    "price": 404.09,
     "rating": 5.0,
     "reviewsCount": 16700,
     "isPrime": true,
@@ -126,7 +126,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
     "originalPrice": 5999.0,
-    "price": 4369.05,
+    "price": 4199.0,
     "rating": 4.9,
     "reviewsCount": 2989,
     "isPrime": true,
@@ -172,10 +172,10 @@ const INITIAL_PRODUCTS = [
     "title": "Logitech Mouse sem fio MX Master 3S edição padrão com receptor USB Logi Bolt, rolagem ultrarrápida, Ergo, 8K DPI, Track on Glass, Cliques silenciosos, USB-C, Bluetooth, Windows, Linux, Chrome",
     "category": "setup",
     "categoryName": "Setup & PC",
-    "image": "https://m.media-amazon.com/images/I/61xKiCADfpL._AC_SS115_.jpg",
+    "image": "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_SS115_.jpg",
     "originalPrice": 699.0,
-    "price": 1826.72,
-    "rating": 4.4,
+    "price": 419.9,
+    "rating": 4.6,
     "reviewsCount": 18700,
     "isPrime": true,
     "badge": "Profissional",
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 299.0,
+    "price": 318.52,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -334,7 +334,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/51MnEf3yzmL._AC_SY355_.jpg",
     "originalPrice": 699.9,
-    "price": 592.54,
+    "price": 592.53,
     "rating": 4.7,
     "reviewsCount": 9800,
     "isPrime": true,
