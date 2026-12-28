@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 27/12/2026 às 17:57
+ * Última atualização automática: 28/12/2026 às 05:50
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 27/12/2026 às 17:57";
+const LAST_CATALOG_SYNC = "Sincronizado em 28/12/2026 às 05:50";
 
 const INITIAL_PRODUCTS = [
   {
@@ -30,7 +30,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/61evEYmxBZL._AC_SY355_.jpg",
     "originalPrice": 649.0,
-    "price": 389.0,
+    "price": 579.01,
     "rating": 4.8,
     "reviewsCount": 42100,
     "isPrime": true,
@@ -126,7 +126,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
     "originalPrice": 5999.0,
-    "price": 4199.0,
+    "price": 3989.05,
     "rating": 4.9,
     "reviewsCount": 2989,
     "isPrime": true,
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 318.52,
+    "price": 320.91,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -270,7 +270,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Livros & Kindle",
     "image": "https://m.media-amazon.com/images/I/714JQx5cAXL._AC_SY355_.jpg",
     "originalPrice": 899.0,
-    "price": 99.0,
+    "price": 899.0,
     "rating": 4.8,
     "reviewsCount": 18200,
     "isPrime": true,
