@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 28/12/2026 às 22:16
+ * Última atualização automática: 29/12/2026 às 06:49
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 28/12/2026 às 22:16";
+const LAST_CATALOG_SYNC = "Sincronizado em 29/12/2026 às 06:49";
 
 const INITIAL_PRODUCTS = [
   {
@@ -14,7 +14,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/51sXUs-tZiL._AC_SY355_.jpg",
     "originalPrice": 49.0,
-    "price": 46.55,
+    "price": 57.99,
     "rating": 4.7,
     "reviewsCount": 18400,
     "isPrime": true,
@@ -30,7 +30,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/61evEYmxBZL._AC_SY355_.jpg",
     "originalPrice": 649.0,
-    "price": 579.0,
+    "price": 599.01,
     "rating": 4.8,
     "reviewsCount": 42100,
     "isPrime": true,
@@ -221,9 +221,9 @@ const INITIAL_PRODUCTS = [
     "category": "games",
     "categoryName": "Games",
     "image": "https://m.media-amazon.com/images/I/51iXILIT27L._AC_SX342_.jpg",
-    "originalPrice": 324.0,
-    "price": 239.18,
-    "rating": 5.0,
+    "originalPrice": 399.0,
+    "price": 379.05,
+    "rating": 4.8,
     "reviewsCount": 14500,
     "isPrime": true,
     "badge": "Controle Gamer",
