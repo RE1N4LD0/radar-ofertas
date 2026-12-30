@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 29/12/2026 às 19:50
+ * Última atualização automática: 30/12/2026 às 05:53
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 29/12/2026 às 19:50";
+const LAST_CATALOG_SYNC = "Sincronizado em 30/12/2026 às 05:53";
 
 const INITIAL_PRODUCTS = [
   {
@@ -172,10 +172,10 @@ const INITIAL_PRODUCTS = [
     "title": "Logitech Mouse sem fio MX Master 3S edição padrão com receptor USB Logi Bolt, rolagem ultrarrápida, Ergo, 8K DPI, Track on Glass, Cliques silenciosos, USB-C, Bluetooth, Windows, Linux, Chrome",
     "category": "setup",
     "categoryName": "Setup & PC",
-    "image": "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_SS115_.jpg",
+    "image": "https://m.media-amazon.com/images/I/61xKiCADfpL._AC_SS115_.jpg",
     "originalPrice": 699.0,
-    "price": 419.9,
-    "rating": 4.6,
+    "price": 1525.64,
+    "rating": 4.4,
     "reviewsCount": 18700,
     "isPrime": true,
     "badge": "Profissional",
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 317.64,
+    "price": 274.0,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -222,7 +222,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Games",
     "image": "https://m.media-amazon.com/images/I/51iXILIT27L._AC_SX342_.jpg",
     "originalPrice": 399.0,
-    "price": 301.35,
+    "price": 379.05,
     "rating": 4.8,
     "reviewsCount": 14500,
     "isPrime": true,
@@ -255,7 +255,7 @@ const INITIAL_PRODUCTS = [
     "image": "https://m.media-amazon.com/images/I/51SbkFRJdwL._AC_SX342_.jpg",
     "originalPrice": 69.97,
     "price": 66.47,
-    "rating": 4.7,
+    "rating": 4.8,
     "reviewsCount": 3800,
     "isPrime": true,
     "badge": "Acessório PS5",
@@ -334,7 +334,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/51MnEf3yzmL._AC_SY355_.jpg",
     "originalPrice": 699.9,
-    "price": 620.1,
+    "price": 629.9,
     "rating": 4.7,
     "reviewsCount": 9800,
     "isPrime": true,
