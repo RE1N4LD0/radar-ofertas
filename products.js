@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 30/12/2026 às 23:34
+ * Última atualização automática: 31/12/2026 às 05:54
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 30/12/2026 às 23:34";
+const LAST_CATALOG_SYNC = "Sincronizado em 31/12/2026 às 05:54";
 
 const INITIAL_PRODUCTS = [
   {
@@ -14,7 +14,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/51sXUs-tZiL._AC_SY355_.jpg",
     "originalPrice": 49.0,
-    "price": 57.99,
+    "price": 46.55,
     "rating": 4.7,
     "reviewsCount": 18400,
     "isPrime": true,
@@ -109,8 +109,8 @@ const INITIAL_PRODUCTS = [
     "category": "tecnologia",
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61nBzdfoI9L._AC_SY355_.jpg",
-    "originalPrice": 119.99,
-    "price": 113.99,
+    "originalPrice": 139.99,
+    "price": 132.99,
     "rating": 4.7,
     "reviewsCount": 2989,
     "isPrime": true,
@@ -238,7 +238,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Games",
     "image": "https://m.media-amazon.com/images/I/81uxfmXpcwL._AC_SY355_.jpg",
     "originalPrice": 899.99,
-    "price": 711.1,
+    "price": 854.99,
     "rating": 4.4,
     "reviewsCount": 9800,
     "isPrime": true,
@@ -253,8 +253,8 @@ const INITIAL_PRODUCTS = [
     "category": "games",
     "categoryName": "Games",
     "image": "https://m.media-amazon.com/images/I/51SbkFRJdwL._AC_SX342_.jpg",
-    "originalPrice": 69.97,
-    "price": 66.47,
+    "originalPrice": 99.97,
+    "price": 94.97,
     "rating": 4.8,
     "reviewsCount": 3800,
     "isPrime": true,
