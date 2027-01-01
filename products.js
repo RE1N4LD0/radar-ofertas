@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 01/01/2027 às 06:20
+ * Última atualização automática: 01/01/2027 às 19:42
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 01/01/2027 às 06:20";
+const LAST_CATALOG_SYNC = "Sincronizado em 01/01/2027 às 19:42";
 
 const INITIAL_PRODUCTS = [
   {
@@ -14,7 +14,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/51sXUs-tZiL._AC_SY355_.jpg",
     "originalPrice": 49.0,
-    "price": 46.55,
+    "price": 49.0,
     "rating": 4.7,
     "reviewsCount": 18400,
     "isPrime": true,
@@ -30,7 +30,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/61evEYmxBZL._AC_SY355_.jpg",
     "originalPrice": 899.0,
-    "price": 599.01,
+    "price": 649.0,
     "rating": 4.8,
     "reviewsCount": 42100,
     "isPrime": true,
@@ -78,7 +78,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa & Eletro",
     "image": "https://m.media-amazon.com/images/I/71DEK6jSqGL._AC_SY355_.jpg",
     "originalPrice": 99.9,
-    "price": 62.49,
+    "price": 63.9,
     "rating": 5.0,
     "reviewsCount": 6666,
     "isPrime": true,
@@ -125,8 +125,8 @@ const INITIAL_PRODUCTS = [
     "category": "tecnologia",
     "categoryName": "Tecnologia",
     "image": "https://m.media-amazon.com/images/I/61zm6pi9ziL._AC_SY355_.jpg",
-    "originalPrice": 5999.0,
-    "price": 4369.05,
+    "originalPrice": 4695.59,
+    "price": 4455.64,
     "rating": 4.9,
     "reviewsCount": 2989,
     "isPrime": true,
@@ -140,7 +140,7 @@ const INITIAL_PRODUCTS = [
     "title": "Anker Zolo Power Bank 20.000mAh, Carregador Portátil, Cabo USB-C Integrado",
     "category": "tecnologia",
     "categoryName": "Tecnologia",
-    "image": "https://m.media-amazon.com/images/I/61sJenYVxrL._AC_SX342_.jpg",
+    "image": "https://m.media-amazon.com/images/I/6163u+t05QL._AC_SX342_.jpg",
     "originalPrice": 305.0,
     "price": 289.75,
     "rating": 4.7,
@@ -174,7 +174,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_SS115_.jpg",
     "originalPrice": 699.0,
-    "price": 419.9,
+    "price": 518.82,
     "rating": 4.6,
     "reviewsCount": 18700,
     "isPrime": true,
@@ -190,7 +190,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/51--g83VecL._AC_SY355_.jpg",
     "originalPrice": 1969.99,
-    "price": 1390.0,
+    "price": 1600.69,
     "rating": 4.9,
     "reviewsCount": 8400,
     "isPrime": true,
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 274.0,
+    "price": 273.99,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -317,8 +317,8 @@ const INITIAL_PRODUCTS = [
     "category": "achadinhos",
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/61IUyaJvKIL._AC_SY355_.jpg",
-    "originalPrice": 35.69,
-    "price": 35.79,
+    "originalPrice": 40.9,
+    "price": 38.85,
     "rating": 4.8,
     "reviewsCount": 14200,
     "isPrime": true,
