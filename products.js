@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 02/01/2027 às 05:45
+ * Última atualização automática: 02/01/2027 às 18:08
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 02/01/2027 às 05:45";
+const LAST_CATALOG_SYNC = "Sincronizado em 02/01/2027 às 18:08";
 
 const INITIAL_PRODUCTS = [
   {
@@ -174,7 +174,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_SS115_.jpg",
     "originalPrice": 699.0,
-    "price": 518.82,
+    "price": 494.0,
     "rating": 4.6,
     "reviewsCount": 18700,
     "isPrime": true,
@@ -191,7 +191,7 @@ const INITIAL_PRODUCTS = [
     "image": "https://m.media-amazon.com/images/I/51--g83VecL._AC_SY355_.jpg",
     "originalPrice": 1969.99,
     "price": 1600.69,
-    "rating": 4.9,
+    "rating": 4.7,
     "reviewsCount": 8400,
     "isPrime": true,
     "badge": "Teclado Gamer",
@@ -206,7 +206,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Setup & PC",
     "image": "https://m.media-amazon.com/images/I/61gzapgXyuL._AC_SY355_.jpg",
     "originalPrice": 399.9,
-    "price": 273.99,
+    "price": 274.0,
     "rating": 4.9,
     "reviewsCount": 32800,
     "isPrime": true,
@@ -318,7 +318,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/61IUyaJvKIL._AC_SY355_.jpg",
     "originalPrice": 40.9,
-    "price": 44.41,
+    "price": 38.85,
     "rating": 4.8,
     "reviewsCount": 14200,
     "isPrime": true,
