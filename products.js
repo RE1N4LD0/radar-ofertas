@@ -1,9 +1,9 @@
 /**
  * Catálogo Oficial Sincronizado Automaticamente com a Amazon Brasil
- * Última atualização automática: 01/01/2027 às 19:42
+ * Última atualização automática: 02/01/2027 às 05:45
  */
 
-const LAST_CATALOG_SYNC = "Sincronizado em 01/01/2027 às 19:42";
+const LAST_CATALOG_SYNC = "Sincronizado em 02/01/2027 às 05:45";
 
 const INITIAL_PRODUCTS = [
   {
@@ -14,7 +14,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Casa Inteligente",
     "image": "https://m.media-amazon.com/images/I/51sXUs-tZiL._AC_SY355_.jpg",
     "originalPrice": 49.0,
-    "price": 49.0,
+    "price": 57.99,
     "rating": 4.7,
     "reviewsCount": 18400,
     "isPrime": true,
@@ -318,7 +318,7 @@ const INITIAL_PRODUCTS = [
     "categoryName": "Achadinhos & Estilo",
     "image": "https://m.media-amazon.com/images/I/61IUyaJvKIL._AC_SY355_.jpg",
     "originalPrice": 40.9,
-    "price": 38.85,
+    "price": 44.41,
     "rating": 4.8,
     "reviewsCount": 14200,
     "isPrime": true,
